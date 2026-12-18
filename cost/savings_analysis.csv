@@ -1,0 +1,4 @@
+clinical_feature,current_canary_usd_30d,routed_model,routed_usd_30d,savings_usd_30d,savings_pct,routing_note
+USSD,3.3248,nvidia/nemotron-3-ultra-550b-a55b:free,2.22,1.1048,33.2,Cleared all gates
+Mobile App,2.3273,nvidia/nemotron-3-ultra-550b-a55b:free,1.554,0.7733,33.2,Best judge_overall (3.65); requires RAG grounding
+Web Portal,0.9974,nvidia/nemotron-3-ultra-550b-a55b:free,0.666,0.3314,33.2,Cleared all gates

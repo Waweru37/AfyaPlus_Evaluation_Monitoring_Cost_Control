@@ -1,0 +1,7 @@
+model,clinical_feature,requests_30d,avg_usd_per_request,projected_usd_30d,projected_ksh_30d
+deepseek-v4.1-flash:free,USSD,11250,0.0002462,2.7698,360.07
+deepseek-v4.1-flash:free,Mobile App,7875,0.0002462,1.9388,252.04
+deepseek-v4.1-flash:free,Web Portal,3375,0.0002462,0.8309,108.02
+nvidia/nemotron-3-ultra-550b-a55b:free,USSD,3750,0.000148,0.555,72.15
+nvidia/nemotron-3-ultra-550b-a55b:free,Mobile App,2625,0.000148,0.3885,50.51
+nvidia/nemotron-3-ultra-550b-a55b:free,Web Portal,1125,0.000148,0.1665,21.64

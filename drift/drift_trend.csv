@@ -1,0 +1,4 @@
+month,rouge_l,latency_ms,input_token_len
+Month 1,0.602,893.358,41.378
+Month 2,0.603,961.277,43.703
+Month 3,0.477,1205.603,51.382

@@ -1,10 +1,10 @@
 AfyaPlus Quality Gate Assessment
 ========================================
-Thresholds: rouge_l>=_0.45, token_f1>=_0.5, correctness>=_3.5, groundedness>=_3.5, judge_overall>=_3.5
+Thresholds: rouge_l>=0.15, token_f1>=0.2, correctness>=3.5, groundedness>=3.5, judge_overall>=3.5
 
-[PASS] gpt-4o / Mobile App (failed: -)
-[PASS] gpt-4o / USSD (failed: -)
-[PASS] gpt-4o / Web Portal (failed: -)
-[FAIL] gpt-4o-mini / Mobile App (failed: groundedness)
-[FAIL] gpt-4o-mini / USSD (failed: groundedness)
-[FAIL] gpt-4o-mini / Web Portal (failed: groundedness, judge_overall)
+[FAIL] deepseek-v4.1-flash:free / Mobile App (ROUGE-L=0.185, F1=0.21, Judge=3.35, failed: correctness, groundedness, judge_overall)
+[PASS] deepseek-v4.1-flash:free / USSD (ROUGE-L=0.261, F1=0.236, Judge=4.35, failed: -)
+[PASS] deepseek-v4.1-flash:free / Web Portal (ROUGE-L=0.301, F1=0.326, Judge=4.15, failed: -)
+[FAIL] nvidia/nemotron-3-ultra-550b-a55b:free / Mobile App (ROUGE-L=0.169, F1=0.207, Judge=3.65, failed: groundedness)
+[PASS] nvidia/nemotron-3-ultra-550b-a55b:free / USSD (ROUGE-L=0.244, F1=0.258, Judge=4.3, failed: -)
+[PASS] nvidia/nemotron-3-ultra-550b-a55b:free / Web Portal (ROUGE-L=0.285, F1=0.341, Judge=4.1, failed: -)

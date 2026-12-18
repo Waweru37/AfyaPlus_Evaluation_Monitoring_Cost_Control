@@ -1,0 +1,7 @@
+model,clinical_feature,rouge_l,token_f1,correctness,groundedness,judge_overall,gate_result,failed_thresholds
+deepseek-v4.1-flash:free,Mobile App,0.185,0.21,3.2,3.2,3.35,FAIL,"correctness, groundedness, judge_overall"
+deepseek-v4.1-flash:free,USSD,0.261,0.236,4.2,4.0,4.35,PASS,-
+deepseek-v4.1-flash:free,Web Portal,0.301,0.326,4.0,3.6,4.15,PASS,-
+nvidia/nemotron-3-ultra-550b-a55b:free,Mobile App,0.169,0.207,3.8,3.4,3.65,FAIL,groundedness
+nvidia/nemotron-3-ultra-550b-a55b:free,USSD,0.244,0.258,4.2,4.0,4.3,PASS,-
+nvidia/nemotron-3-ultra-550b-a55b:free,Web Portal,0.285,0.341,4.0,3.6,4.1,PASS,-

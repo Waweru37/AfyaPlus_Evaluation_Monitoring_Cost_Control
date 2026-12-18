@@ -1,0 +1,5 @@
+prompt_config,in_tokens,out_tokens,deepseek-v4.1-flash:free_usd,nvidia/nemotron-3-ultra-550b-a55b:free_usd
+zero_shot,120,120,0.0001644,9.6e-05
+role_based,220,150,0.0002244,0.000134
+chain_of_thought,300,240,0.000345,0.000204
+defensive_guardrails,260,160,0.0002462,0.000148

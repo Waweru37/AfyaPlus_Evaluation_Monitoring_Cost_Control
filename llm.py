@@ -6,23 +6,25 @@ from langchain_openai import ChatOpenAI
 load_dotenv()
 
 
-def build_llm(temperature: float = 0.0, max_tokens: int = 400):
-    th_key = os.getenv("TOKENHARBOR_API_KEY")
+def build_llm(temperature: float = 0.0, max_tokens: int = 240):
+    th_key = os.getenv("TOKENHARBOR_API_KEY", "").strip()
     if th_key:
         return ChatOpenAI(
-            model=os.getenv("TOKENHARBOR_MODEL", "deepseek-v4.1-flash"),
+            model=os.getenv("TOKENHARBOR_MODEL", "deepseek-v4.1-flash:free"),
             temperature=temperature,
             max_tokens=max_tokens,
+            timeout=30.0,
             base_url=os.getenv("TOKENHARBOR_BASE_URL", "https://tokenharbor.ai/v1"),
             openai_api_key=th_key,
         )
 
-    or_key = os.getenv("OPENROUTER_API_KEY")
+    or_key = os.getenv("OPENROUTER_API_KEY", "").strip()
     if or_key:
         return ChatOpenAI(
-            model=os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3-ultra-550b-a55b"),
+            model=os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3-ultra-550b-a55b:free"),
             temperature=temperature,
             max_tokens=max_tokens,
+            timeout=30.0,
             base_url=os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
             openai_api_key=or_key,
         )
