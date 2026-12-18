@@ -1,0 +1,10 @@
+AfyaPlus Quality Gate Assessment
+========================================
+Thresholds: rouge_l>=_0.45, token_f1>=_0.5, correctness>=_3.5, groundedness>=_3.5, judge_overall>=_3.5
+
+[PASS] gpt-4o / Mobile App (failed: -)
+[PASS] gpt-4o / USSD (failed: -)
+[PASS] gpt-4o / Web Portal (failed: -)
+[FAIL] gpt-4o-mini / Mobile App (failed: groundedness)
+[FAIL] gpt-4o-mini / USSD (failed: groundedness)
+[FAIL] gpt-4o-mini / Web Portal (failed: groundedness, judge_overall)
