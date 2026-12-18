@@ -4,7 +4,7 @@ The FastAPI app itself lives in the project root (../dashboard.py); this launche
 adds the root to sys.path and switches the working directory to the root so the
 drift/cost/evaluation CSVs resolve correctly.
 
-Run from the capstone-week3 directory:  python dashboard/launch.py
+Run from the repository root:  python dashboard/launch.py
 Then open http://127.0.0.1:8000  (Prometheus scrape: /metrics)
 """
 import os

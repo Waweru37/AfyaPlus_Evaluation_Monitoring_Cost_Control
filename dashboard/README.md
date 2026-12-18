@@ -6,7 +6,7 @@ launch entry point and instructions required by the Week 3 deliverables.
 ## Launch
 
 ```bash
-cd capstone-week3
+cd AfyaPlus_Evaluation_Monitoring_Cost_Control
 pip install -r requirements.txt      # fastapi, uvicorn
 python dashboard/launch.py           # serves on http://127.0.0.1:8000
 ```
