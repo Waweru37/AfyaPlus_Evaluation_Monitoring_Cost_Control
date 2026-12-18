@@ -1,11 +1,7 @@
-# AfyaPlus AI Capstone — Week 3
 ## Evaluation, Monitoring & Cost Control
 
-A self-contained capstone consolidating Week 3: automated metrics (BLEU-4,
-ROUGE-L, Token F1), LLM-as-a-Judge, a quality-gate assessment, three-month
-statistical drift detection (Evidently AI), a 30-day token cost model with
-gate-aware routing savings, and a FastAPI observability dashboard with a
-Prometheus `/metrics` endpoint — plus a one-page executive summary.
+This project contains: automated metrics (BLEU-4, ROUGE-L, Token F1), LLM-as-a-Judge, a quality-gate assessment, three-month statistical drift detection (Evidently AI), a 30-day token cost model with
+gate-aware routing savings, and a FastAPI observability dashboard with a Prometheus `/metrics` endpoint — plus a one-page executive summary.
 
 ### What's inside
 
